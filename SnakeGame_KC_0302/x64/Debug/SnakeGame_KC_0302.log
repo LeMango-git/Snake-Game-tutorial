@@ -1,0 +1,8 @@
+﻿  SnakeGame_KC_0302.cpp
+E:\Just doing CPP by itself\SnakeGame_KC_0302\SnakeGame_KC_0302\SnakeGame_KC_0302.cpp(104,64): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\Just doing CPP by itself\SnakeGame_KC_0302\SnakeGame_KC_0302\SnakeGame_KC_0302.cpp(104,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\Just doing CPP by itself\SnakeGame_KC_0302\SnakeGame_KC_0302\SnakeGame_KC_0302.cpp(110,11): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+E:\Just doing CPP by itself\SnakeGame_KC_0302\SnakeGame_KC_0302\SnakeGame_KC_0302.cpp(111,11): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  SnakeGame_KC_0302.vcxproj -> E:\Just doing CPP by itself\SnakeGame_KC_0302\x64\Debug\SnakeGame_KC_0302.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
